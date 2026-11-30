@@ -153,7 +153,7 @@
     "@ethersproject/signing-key": "^5.7.0",
     "@ethersproject/wallet": "^5.7.0",
     "@vocdoni/proto": "1.14.0",
-    "axios": "0.27.2",
+    "axios": "0.34.0",
     "blakejs": "^1.2.1",
     "blindsecp256k1": "^0.0.6",
     "iso-language-codes": "^1.1.0",
